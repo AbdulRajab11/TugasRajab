@@ -1,1 +1,2 @@
-Nim : D0223518 
+Nama : Abdul Rajab 
+Nim : (D0223518) 
